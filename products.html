@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Wheel Sale</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="top-bar">
+    <p>📞 Call us: (555) 123-TIRE | 🚚 Free installation on orders $200+ | ⏰ Mon-Sat: 8AM-7PM | Sun: 10AM-5PM</p>
+  </div>
+
+  <header>
+    <div class="logo">WS <span>Wheel Sale</span></div>
+    <input type="text" class="search" placeholder="Search products...">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">About/Contact</a>
+    </nav>
+    <div class="cart">🛒<span id="cart-count">0</span></div>
+  </header>
+
+  <main>
+    <h2 class="section-title">Premium Rim Collection</h2>
+    <p class="section-subtitle">Exclusive selection of custom rims and alloy wheels. Various sizes and finishes available.</p>
+
+    <div class="product-grid">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <span class="discount">33% OFF</span>
+        <img src="https://s.garasi.id/q80/store_products/ce292f75-f026-4e9a-b414-c8fd12d329d0.jpg" alt="Forged Carbon Fiber Wheels">
+        <h3>Forged Carbon Fiber Wheels</h3>
+        <p class="reviews">⭐ 4.7 (89 reviews)</p>
+        <p class="price"><span class="old">$899</span> $599</p>
+        <button onclick="addToCart()">Add to Cart</button>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <span class="discount">35% OFF</span>
+        <img src="https://cdn.pricebook.co.id/images/product/M/90720_M_1.jpg" alt="Sport Alloy Wheels">
+        <h3>Sport Alloy Wheels</h3>
+        <p class="reviews">⭐ 4.5 (134 reviews)</p>
+        <p class="price"><span class="old">$459</span> $299</p>
+        <button onclick="addToCart()">Add to Cart</button>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <span class="discount">33% OFF</span>
+        <img src="https://media.monotaro.id/mid01/full/Otomotif%2C%20Truk%20%26%20Sepeda%20Motor/Ban%2C%20Bagian%20Kaki%20Mobil/Ban/Tires%20for%20Forklift%20Trucks%20%26%20Construction%20Machinery/Bridgestone%20Ban%20Mobil%20Techno/qaP105395946-1.jpg" alt="Premium Chrome Wheels">
+        <h3>Premium Chrome Wheels</h3>
+        <p class="reviews">⭐ 4.8 (67 reviews)</p>
+        <p class="price"><span class="old">$749</span> $499</p>
+        <button onclick="addToCart()">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Wheel Sale. All rights reserved.</p>
+  </footer>
+</body>
+</html>
